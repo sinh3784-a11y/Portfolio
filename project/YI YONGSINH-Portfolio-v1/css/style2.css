@@ -1,0 +1,89 @@
+/*language page*/
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color: beige;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url(/photo/p4.webp);
+}
+.header{
+    margin: auto;
+    border-bottom: 2px dashed;
+    border-color: rgb(234, 133, 18);
+    height: 50px;
+    background-color: rgb(249, 223, 223);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+.header a{
+    background-color: brown;
+    border: 2px solid;
+    border-color: rgb(239, 176, 50);
+    color: rgb(252, 252, 252);
+    width: 120px;
+    height: 26px;
+    border-radius: 10px;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.header a:hover{
+    background-color: rgb(66, 205, 159);
+}
+h2{
+    font-size: 50px;
+    color: azure;
+    text-align: center;
+    margin-bottom: 50px;
+}
+.main{
+    color: azure;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    display: flex;
+    margin-top: 50p;
+}
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom:183px ;
+}
+.main div span img{
+    width: 80px;
+    height: 80px;
+}
+
+.main div span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 50px;
+}
+.main div h2{
+    font-size: 28px;
+}
+.main div {
+    margin: 50px;
+    border: 2px  solid red;
+    width: 400px;
+    height: 550px;
+    background-color: rgb(162, 113, 54);
+    border-radius: 20px;
+}
+.main div:hover{
+    background-color: rgb(157, 70, 186);
+}
+.main div ul{
+    font-size: 20px;
+}
+.footer{
+    color: azure;
+}

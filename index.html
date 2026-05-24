@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YI YONGSINH</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="/project/YI YONGSINH-Portfolio-v1/">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <!-- css style with anime -->
+    <style>
+        @keyframes marquee {
+            0%{
+                 transform: translateX(100%);
+            }
+            100%{
+                transform: translateX(-100%);
+            }
+        }
+
+        .animate-marquee{
+            animation: marquee 20s linear infinite;
+        }
+    </style>
+</head>
+<body class="contianer max-y font-serif">
+    <nav class="md:inset-shadow-indigo-500/50 md:relative md:container">
+        <header class="z-50 bg-red-100 fixed top-0 right-0 left-0 md:flex md:justify-between md:border-2 md:rounded-lg md:items-center md:m-0 md:p-3 shadow-xl/10">
+            <div class="md:ml-3 md:border-b-1">
+                <p class="md:">YI YONGSINH</p>
+            </div>
+            <!-- other page  -->
+            <div class="md:flex md:justify-center md:items-center md:gap-5">
+                <a href="#" class="md:border-b-1 md:rounded-xl md:px-3 ">Home</a>
+                <a href="#" class="md:border-b-1 md:rounded-xl md:px-3 ">Project</a>
+                <a href="#" class="md:border-b-1 md:rounded-xl md:px-3 ">Technology</a>
+                <a href="#" class="md:border-b-1 md:rounded-xl md:px-3 ">Contact</a>
+            </div>
+            <!-- Hire button -->
+            <div class="md:border-1 md:rounded-xl md:px-3 md:bg-blue-500">
+                <button type="button">Hire Me</button>
+            </div>
+        </header>
+    </nav>
+    <main class="container max-x">
+        <!-- profile -->
+        <section class="flex items-center justify-center gap-1 mt-25 z-50 mb-27 md:container">
+            <!-- Title Profile -->
+            
+            <!-- image of profile -->
+            <div class="">
+                <img class=" md:w-90 md:h-145 md:drop-shadow-xl/50" src="/asset/profile1.png" alt="profile">
+            </div>
+            <!-- description about profile --> 
+            <div class="md:mb-24">
+                <h1 class="md:text-blue-400 md:text-lg">Helllo I'm</h1>
+                <div class="md:flex md:justify-start md:items-center">
+                    <h1 class="md:ml-5 md:text-3xl md:text-">YI YONGSINH</h1>
+                    <h1 class="md:ml-3 md:text-3xl">|</h1>
+                </div>
+                <h4 class="md:ml-5 md:text-blue-500">Full Stack Developer</h4>
+                <p class="md:text-[12px]">I'm a Computer Science student at the Royal University of Phnom Penh<br> with a passion for building modern, user-friendly web applications.
+                    <br> I enjoy turning ideas into real-world solutions using code.</p>
+            </div>
+        </section>
+        <!-- project card-->
+        <div class="flex flex-col items-center justify-center">
+            <h1 class="text-3xl drop-shadow-xl/50 text-center">Project Page</h1>
+            <!-- Portfolio version 1 -->
+            <div>
+                <a href="/project/YI YONGSINH-Portfolio-v1/">learn more</a>
+            </div>
+        </div>
+        <!-- technology skill -->
+        <article>
+            <div class="overflow-hidden w-full py-5 bg-white">
+                <div class="flex items-center justify-center">
+                    <h1 class="md:text-3xl drop-shadow-xl/50">Technology Page</h1>
+                </div>
+                <div class="flex gap-10 animate-marquee whitespace-nowrap mt-10">
+                    <div class="md:w-30 flex flex-col justify-center items-center">
+                        <!-- c programming -->
+                        <img class="md:w-25 md:h-18" src="/asset/c logo.webp" alt="">
+                        <h2 class="md:text-[12px]">C</h2>
+                        <h2 class="md:text-[12px]">Programming</h2>
+                    </div>
+                    <div class="md:w-30 flex flex-col justify-center items-center">
+                        <!-- c++ programming -->
+                        <img class="md:w-15 md:mt-1" src="/asset/c++ logo.webp" alt="">
+                        <h2 class="md:text-[12px] ">C++</h2>
+                        <h2 class="md:text-[12px]">Programming</h2>
+                    </div>
+                    <div class="md:w-30 flex flex-col justify-center items-center">
+                        <!-- Java programing -->
+                        <img class="md:w-23 rounded-full" src="/asset/java logo.webp" alt="">
+                        <h2 class="md:text-[12px]">Java</h2>
+                        <h2 class="md:text-[12px]">Programming</h2>
+                    </div>
+                    <div class="md:w-30 flex flex-col justify-center items-center">
+                        <!-- php programming -->
+                        <img src="/asset/php logo.webp" class="md:w-18 rounded-full" alt="">
+                        <h2 class="md:text-[12px]">PHP</h2>
+                        <h2 class="md:text-[12px]">Programming</h2>
+                    </div>
+                    <div class="md:w-30 flex flex-col justify-center items-center">
+                        <!-- python -->
+                        <img class="md:w-18" src="/asset/python logo.webp" alt="">
+                        <h2 class="md:text-[12px]">Python</h2>
+                        <h2 class="md:text-[12px]">Programming</h2>
+                    </div>
+                    <div class="md:w-30 flex flex-col justify-center items-center">
+                        <!-- database -->
+                        <img class="md:w-30 md:h-18" src="/asset/sql logo.webp" alt="">
+                        <h2 class="md:text-[12px]">MySQL</h2>
+                        <h2 class="md:text-[12px]">Database</h2>
+                    </div>
+                    <div class="md:w-35 flex flex-col justify-center items-center">
+                        <!-- html -->
+                        <img class="md:w-60 md:h-16 md:mt-3" src="/asset/html logo.webp" alt="html">
+                        <h2 class="md:text-[12px] md:mt-4">HTML</h2>
+                    </div>
+                    <div class="md:w-30 flex flex-col jusitfy-center items-center">
+                        <!-- css -->
+                        <img class="md:w-30 md:h-16 md:mt-3" src="/asset/css logo.webp" alt="">
+                        <h2 class="md:text-[12px] md:mt-5">CSS</h2>
+                    </div>
+                    <div class="md:w-30 flex flex-col justify-center items-center">
+                        <!-- tailwind -->
+                        <img class="md:w-19 md:h-19" src="/asset/tailwind logo.webp" alt="">
+                        <h2 class="md:text-[12px]">Tailwind</h2>
+                        <h2 class="md:text-[12px]">Framwork</h2>
+                    </div>
+                    <div class="md:w-30 flex flex-col justify-col items-center">
+                        <!-- bootstrapt -->
+                        <img class="md:w-17 md:h-18" src="/asset/bootscrap logo.webp" alt="bootsprapt">
+                        <h2 class="md:text-[12px] md:mt-2">Bootstrapt</h2>
+                        <h2 class="md:text-[12px]">Framwork</h2>
+                    </div>
+                    <div class="md:w-30 flex flex-col justify-center items-center">
+                        <!-- git-->
+                        <img class="md:w-40 md:h-18" src="/asset/git logo.webp" alt="git">
+                        <br>
+                        <h2 class="md:text-[12px]">Git</h2>
+                    </div>
+                    <div class="md:w-30 flex flex-col justify-center items-center">
+                        <!-- github-->
+                        <img class="md:w-20 md:h-16 md:mt-2" src="/asset/github logo.webp" alt="">
+                        <br>
+                        <h2 class="md:text-[12px]">Github</h2>
+                    </div>
+                    <div class="md:w-30 flex flex-col justify-center items-center">
+                        <!--docker  -->
+                    <img class="md:w-16 md:h-17 md:mb-1" src="/asset/docker logo.webp" alt="">
+                        <br>
+                        <h2 class="md:text-[12px] md:">Docker</h2>
+                     </div>
+                </div>
+            </div>
+        </article>
+        <!-- contect page -->
+        <div class="md:mt-20 md:mb-50">
+            <div class="flex flex-row items-center justify-between md:mt-10">
+                <div>
+                    <h1>Let's start</h1>
+                    <h1>work together</h1>
+                    <p>
+                        Ready to start your next project? Get in touch today. Send a message, and let's discuss how we can achieve your goals. Guaranteed response within 24 hours.
+                    </p>
+                    <div>
+                        <div class="flex flex-row">
+                            <i class="fa-regular fa-envelope md:bg-red-100 p-1 m-1"></i>
+                            <h4>sinh3784@gmail.com</h4>
+                        </div>
+                        <div class="flex flex-row">
+                            <i></i>
+                            <h4>+855 11 416 703</h4>
+                        </div>
+                        <div class="flex flex-row">
+                            <i></i>
+                            <h4>Phnom Penh, Cambodia</h4>
+                        </div>
+                        <div class="flex flex-row">
+                            <i></i>
+                            <h4>Replies within 24 hours</h4>
+                        </div>
+                    </div>
+                </div>
+                <!-- message form -->
+                <div class="flex justify-end md:mr-10">
+                    <form action="" class="bg-olive-100 shadow-xl/20 md:border-2 md:w-80 md:h-95 md:p-5 md:m-3 rounded-xl flex flex-col items-center">
+                        <div class="md:w-58">
+                            <!-- name form -->
+                            <div class="flex flex-col">
+                                <label for="email" class="form-label md:ml-3 md:mt-4">Name</label>
+                                <div class="md:border-1 rounded-lg md:p-1 md:flex md:flex-row">
+                                    <i class="fa-regular fa-envelope md:mt-[5px] md:ml-1"></i>
+                                    <h1 class="md:ml-2">|</h1>
+                                    <input type="text" id="name" placeholder="Your name ..." class="text-left md:ml-2 no-underline focus:outline-none">
+                                </div>
+                            </div>
+                            <!-- Email form -->
+                            <div class="flex flex-col">
+                                <label for="email" class="form-label md:ml-3 md:mt-4">Email</label>
+                                <div class="md:border-1 rounded-lg md:p-1 md:flex md:flex-row">
+                                    <i class="fa-regular fa-envelope md:mt-[5px] md:ml-1"></i>
+                                    <h1 class="md:ml-2">|</h1>
+                                    <input type="email" id="email" placeholder="Your email ..." class="text-left md:ml-2 no-underline focus:outline-none">
+                                </div>
+                            </div>
+                            <!-- Topic form -->
+                            <div class="flex flex-col">
+                                <label for="email" class="form-label md:ml-3 md:mt-4">Topic</label>
+                                <div class="md:border-1 rounded-lg md:p-1 md:flex md:flex-row">
+                                    <i class="fa-solid fa-lock md:mt-[5px] md:ml-1"></i>
+                                    <h1 class="md:ml-2">|</h1>
+                                    <input type="password" id="password" placeholder="Your topic ..." class="text-left md:ml-2 no-underline focus:outline-none">
+                                </div>
+                            </div>
+                            <div class="md:flex md:flex-row md:justify-center md:items-center md:gap-2 md:mt-2">
+
+                                <h1 class="text-[13px]">forget Password ?</h1>
+                            </div>
+                            <!-- submit button -->
+                            <div class="md:flex md:justify-center md:items-center md:mt-5">
+                                <button type="submit" class="border-1 rounded-2xl cursor-pointer hover:bg-blue-400 hover:shadow-indigo-500/50 hover:shadow-lg focus:outline-1 focus:outline-offset-2 focus:outline-blue-600 active:bg-blue-700 px-6 md:mx-3 text-lg">Log In</button>
+                            </div>
+                            <div class="md:flex md:justify-center md:items-center mt-2">
+                                <h4 class="text-[12px] mr-2">Don't have an accuont ?</h4>
+                                <a href="" class="text-[12px] underline hover:text-blue-500">Sign Up</a>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+    <footer>
+        <p>&copy build by Yi YongSinh 2026</p>
+    </footer>
+</body>
+</html>
