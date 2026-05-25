@@ -11,17 +11,16 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
     <!-- css style with anime -->
     <style>
-        @keyframes marquee {
-            0%{
-                 transform: translateX(100%);
+        @keyframes scroll {
+            to{
+                 transform: translateX(-50%);
             }
-            100%{
-                transform: translateX(-100%);
+            from{
+                transform: translateX(100%);
             }
         }
-
-        .animate-marquee{
-            animation: marquee 20s linear infinite;
+        .animate-scroll{
+            animation: scroll 20s linear infinite;
         }
     </style>
 </head>
@@ -74,88 +73,92 @@
             </div>
         </div>
         <!-- technology skill -->
-        <article>
-            <div class="overflow-hidden w-full py-5 bg-white">
+        <article class="container text-center">
+            <div class="py-5 bg-white">
                 <div class="flex items-center justify-center">
                     <h1 class="md:text-3xl drop-shadow-xl/50">Technology Page</h1>
                 </div>
-                <div class="flex gap-10 animate-marquee whitespace-nowrap mt-10">
-                    <div class="md:w-30 flex flex-col justify-center items-center">
-                        <!-- c programming -->
-                        <img class="md:w-25 md:h-18" src="/asset/c logo.webp" alt="">
-                        <h2 class="md:text-[12px]">C</h2>
-                        <h2 class="md:text-[12px]">Programming</h2>
+                <div class="overflow-hidden flex-inline md:w-full justify-center items-center">
+                    <div class="flex gap-8 animate-scroll whitespace-nowrap mt-10">
+                        <div class="md:w-30 flex flex-col justify-center items-center">
+                            <!-- c programming -->
+                            <img class="md:w-25 md:h-18" src="/asset/c logo.webp" alt="">
+                            <h2 class="md:text-[12px]">C</h2>
+                            <h2 class="md:text-[12px]">Programming</h2>
+                        </div>
+                        <div class="md:w-30 flex flex-col justify-center items-center">
+                            <!-- c++ programming -->
+                            <img class="md:w-15 md:mt-1" src="/asset/c++ logo.webp" alt="">
+                            <h2 class="md:text-[12px] ">C++</h2>
+                            <h2 class="md:text-[12px]">Programming</h2>
+                        </div>
+                        <div class="md:w-30 flex flex-col justify-center items-center">
+                            <!-- Java programing -->
+                            <img class="md:w-23  rounded-full" src="/asset/java logo.webp" alt="">
+                            <h2 class="md:text-[12px]">Java</h2>
+                            <h2 class="md:text-[12px]">Programming</h2>
+                        </div>
+                        <div class="md:w-30 flex flex-col justify-center items-center">
+                            <!-- php programming -->
+                            <img src="/asset/php logo.webp" class="md:w-18 rounded-full" alt="">
+                            <h2 class="md:text-[12px]">PHP</h2>
+                            <h2 class="md:text-[12px]">Programming</h2>
+                        </div>
+                        <div class="md:w-30 flex flex-col justify-center items-center">
+                            <!-- python -->
+                            <img class="md:w-18" src="/asset/python logo.webp" alt="">
+                            <h2 class="md:text-[12px]">Python</h2>
+                            <h2 class="md:text-[12px]">Programming</h2>
+                        </div>
+                        <div class="md:w-30 flex flex-col justify-center items-center">
+                            <!-- database -->
+                            <img class="md:w-30 md:h-18" src="/asset/sql logo.webp" alt="">
+                            <h2 class="md:text-[12px]">MySQL</h2>
+                            <h2 class="md:text-[12px]">Database</h2>
+                        </div>
+                        <div class="md:w-35 flex flex-col justify-center items-center">
+                            <!-- html -->
+                            <img class="md:w-30 md:h-16 md:mt-3" src="/asset/html logo.webp" alt="html">
+                            <h2 class="md:text-[12px] md:mt-4">HTML</h2>
+                        </div>
+                        <div class="md:w-30 flex flex-col jusitfy-center items-center">
+                            <!-- css -->
+                            <img class="md:w-25" src="/asset/css logo.webp" alt="">
+                            <h2 class="md:text-[12px] md:mt-5">CSS</h2>
+                        </div>
+                        <div class="md:w-30 flex flex-col justify-center items-center">
+                            <!-- tailwind -->
+                            <img class="md:w-19 md:h-19" src="/asset/tailwind logo.webp" alt="">
+                            <h2 class="md:text-[12px]">Tailwind</h2>
+                            <h2 class="md:text-[12px]">Framwork</h2>
+                        </div>
+                        <div class="md:w-30 flex flex-col justify-col items-center">
+                            <!-- bootstrapt -->
+                            <img class="md:w-17 md:h-18" src="/asset/bootscrap logo.webp" alt="bootsprapt">
+                            <h2 class="md:text-[12px] md:mt-2">Bootstrapt</h2>
+                            <h2 class="md:text-[12px]">Framwork</h2>
+                        </div>
+                        <div class="md:w-30 flex flex-col justify-center items-center">
+                            <!-- git-->
+                            <img class="md:w-20 rounded-full" src="/asset/git logo.webp" alt="git">
+                            <br>
+                            <h2 class="md:text-[12px]">Git</h2>
+                        </div>
+                        <div class="md:w-30 flex flex-col justify-center items-center">
+                            <!-- github-->
+                            <img class="md:w-20 md:h-16 md:mt-2" src="/asset/github logo.webp" alt="">
+                            <br>
+                            <h2 class="md:text-[12px]">Github</h2>
+                        </div>
+                        <div class="md:w-30 flex flex-col justify-center items-center">
+                            <!--docker  -->
+                        <img class="md:w-16 md:h-17 md:mb-1" src="/asset/docker logo.webp" alt="">
+                            <br>
+                            <h2 class="md:text-[12px] md:">Docker</h2>
+                        </div>
+                        <!-- doupication  -->
+                        
                     </div>
-                    <div class="md:w-30 flex flex-col justify-center items-center">
-                        <!-- c++ programming -->
-                        <img class="md:w-15 md:mt-1" src="/asset/c++ logo.webp" alt="">
-                        <h2 class="md:text-[12px] ">C++</h2>
-                        <h2 class="md:text-[12px]">Programming</h2>
-                    </div>
-                    <div class="md:w-30 flex flex-col justify-center items-center">
-                        <!-- Java programing -->
-                        <img class="md:w-23 rounded-full" src="/asset/java logo.webp" alt="">
-                        <h2 class="md:text-[12px]">Java</h2>
-                        <h2 class="md:text-[12px]">Programming</h2>
-                    </div>
-                    <div class="md:w-30 flex flex-col justify-center items-center">
-                        <!-- php programming -->
-                        <img src="/asset/php logo.webp" class="md:w-18 rounded-full" alt="">
-                        <h2 class="md:text-[12px]">PHP</h2>
-                        <h2 class="md:text-[12px]">Programming</h2>
-                    </div>
-                    <div class="md:w-30 flex flex-col justify-center items-center">
-                        <!-- python -->
-                        <img class="md:w-18" src="/asset/python logo.webp" alt="">
-                        <h2 class="md:text-[12px]">Python</h2>
-                        <h2 class="md:text-[12px]">Programming</h2>
-                    </div>
-                    <div class="md:w-30 flex flex-col justify-center items-center">
-                        <!-- database -->
-                        <img class="md:w-30 md:h-18" src="/asset/sql logo.webp" alt="">
-                        <h2 class="md:text-[12px]">MySQL</h2>
-                        <h2 class="md:text-[12px]">Database</h2>
-                    </div>
-                    <div class="md:w-35 flex flex-col justify-center items-center">
-                        <!-- html -->
-                        <img class="md:w-60 md:h-16 md:mt-3" src="/asset/html logo.webp" alt="html">
-                        <h2 class="md:text-[12px] md:mt-4">HTML</h2>
-                    </div>
-                    <div class="md:w-30 flex flex-col jusitfy-center items-center">
-                        <!-- css -->
-                        <img class="md:w-30 md:h-16 md:mt-3" src="/asset/css logo.webp" alt="">
-                        <h2 class="md:text-[12px] md:mt-5">CSS</h2>
-                    </div>
-                    <div class="md:w-30 flex flex-col justify-center items-center">
-                        <!-- tailwind -->
-                        <img class="md:w-19 md:h-19" src="/asset/tailwind logo.webp" alt="">
-                        <h2 class="md:text-[12px]">Tailwind</h2>
-                        <h2 class="md:text-[12px]">Framwork</h2>
-                    </div>
-                    <div class="md:w-30 flex flex-col justify-col items-center">
-                        <!-- bootstrapt -->
-                        <img class="md:w-17 md:h-18" src="/asset/bootscrap logo.webp" alt="bootsprapt">
-                        <h2 class="md:text-[12px] md:mt-2">Bootstrapt</h2>
-                        <h2 class="md:text-[12px]">Framwork</h2>
-                    </div>
-                    <div class="md:w-30 flex flex-col justify-center items-center">
-                        <!-- git-->
-                        <img class="md:w-40 md:h-18" src="/asset/git logo.webp" alt="git">
-                        <br>
-                        <h2 class="md:text-[12px]">Git</h2>
-                    </div>
-                    <div class="md:w-30 flex flex-col justify-center items-center">
-                        <!-- github-->
-                        <img class="md:w-20 md:h-16 md:mt-2" src="/asset/github logo.webp" alt="">
-                        <br>
-                        <h2 class="md:text-[12px]">Github</h2>
-                    </div>
-                    <div class="md:w-30 flex flex-col justify-center items-center">
-                        <!--docker  -->
-                    <img class="md:w-16 md:h-17 md:mb-1" src="/asset/docker logo.webp" alt="">
-                        <br>
-                        <h2 class="md:text-[12px] md:">Docker</h2>
-                     </div>
                 </div>
             </div>
         </article>
@@ -195,7 +198,7 @@
                             <div class="flex flex-col">
                                 <label for="email" class="form-label md:ml-3 md:mt-4">Name</label>
                                 <div class="md:border-1 rounded-lg md:p-1 md:flex md:flex-row">
-                                    <i class="fa-regular fa-envelope md:mt-[5px] md:ml-1"></i>
+                                    <img src="/asset/icon/user.png" class="w-5 h-5 md:mt-[2px] md:ml-1" alt="user">
                                     <h1 class="md:ml-2">|</h1>
                                     <input type="text" id="name" placeholder="Your name ..." class="text-left md:ml-2 no-underline focus:outline-none">
                                 </div>
@@ -224,7 +227,7 @@
                             </div>
                             <!-- submit button -->
                             <div class="md:flex md:justify-center md:items-center md:mt-5">
-                                <button type="submit" class="border-1 rounded-2xl cursor-pointer hover:bg-blue-400 hover:shadow-indigo-500/50 hover:shadow-lg focus:outline-1 focus:outline-offset-2 focus:outline-blue-600 active:bg-blue-700 px-6 md:mx-3 text-lg">Log In</button>
+                                <button type="submit" class="border-1 rounded-2xl cursor-pointer hover:bg-blue-400 hover:shadow-indigo-500/50 hover:shadow-lg focus:outline-1 focus:outline-offset-2 focus:outline-blue-600 active:bg-blue-700 px-6 md:mx-3 text-lg">Send Message</button>
                             </div>
                             <div class="md:flex md:justify-center md:items-center mt-2">
                                 <h4 class="text-[12px] mr-2">Don't have an accuont ?</h4>
