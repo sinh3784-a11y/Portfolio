@@ -9,7 +9,7 @@
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <link rel="stylesheet" href="./css/anima.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
 <body class="contianer mx-auto font-serif">
     <nav class="inset-shadow-indigo-500/50 relative container">
@@ -25,27 +25,27 @@
                 <a href="#" class="border-b-1 rounded-xl px-3 ">Contact</a>
             </div>
             <!-- Hire button -->
-            <div class="border-1 rounded-xl px-3 bg-blue-500">
+            <div class="border-1 rounded-xl px-3 bg-blue-300">
                 <button type="button">Hire Me</button>
             </div>
         </header>
     </nav>
     <main class="container mx-auto md:mt-0">
         <!-- profile -->
-        <section class="container flex items-center justify-center gap-1 mt-30 z-50 mb-27 ">  
+        <section class="container flex items-center justify-center gap-4 mt-30 z-50 mb-27 ">  
             <!-- image of profile -->
             <div class="">
-                <img class=" w-130 h-200 drop-shadow-xl/50" src="/asset/profile1.png" alt="profile">
+                <img class=" md:w-120 md:h-145 drop-shadow-xl/50" src="/asset/profile1.png" alt="profile">
             </div>
             <!-- description about profile --> 
-            <div class="md:mb-24">
+            <div class="md:mb-1">
                 <h1 class="md:text-blue-400 md:text-xl">Helllo I'm</h1>
                 <div class="md:flex md:justify-start md:items-center">
-                    <h1 class="md:ml-5 md:text-4xl md:text-">YI YONGSINH</h1>
-                    <h1 class="md:ml-3 md:text-4xl">|</h1>
+                    <h1 class="md:ml-5 md:text-3xl md:text-">YI YONGSINH</h1>
+                    <h1 class="md:ml-3 md:text-3xl">|</h1>
                 </div>
                 <h4 class="md:ml-4 md:text-blue-500 md:text-xl">Full Stack Developer</h4>
-                <p class="md:text-lg">I'm a Computer Science student at <br>the Royal University of Phnom Penh<br> with a passion for building modern, user-friendly web applications.
+                <p class="md:text-lg">I'm a Computer Science student at the Royal University of Phnom Penh<br> with a passion for building modern, user-friendly web applications.
                     <br> I enjoy turning ideas into real-world solutions using code.</p>
             </div>
         </section>
@@ -60,11 +60,51 @@
             </div>
         </div>
         <!-- technology skill -->
-        <article class="container text-center md:mt-20">
+        <article class="container text-center md:mt-30">
             <div class="">
                 <div class="flex items-center justify-center">
                     <h1 class="md:text-3xl drop-shadow-xl/50">Technology Page</h1>
                 </div>
+                <form class="flex justify-center items-center md:mt-15 mb-10">
+                    <div class="w-125 h-40 rounded-xl bg-red-100 drop-shadow-xl/30">
+                        <!-- fontend -->
+                        <div class="flex flex-row mt-5 ml-5">
+                            <p class="md:w-25 border-1 rounded-xl md:px-2">Fontend</p>
+                            <div class="flex flex-row ml-10 gap-5 md:px-1">
+                                <p>HTML</p>
+                                <p>CSS</p>
+                                <p>TAILWIND</p>
+                                <p>BOOTSTRAP</p>
+                            </div>
+                        </div>
+                        <!-- backend -->
+                        <div class="flex flex-row mt-5 ml-5 ">
+                            <p class="md:w-25 border-1 rounded-xl md:px-2">Backend</p>
+                            <div class="flex flex-row ml-10 gap-5 md:px-1">
+                                <p>JAVA</p>
+                                <p>PHP</p>
+                                <p>PYTHON</p>
+                            </div>
+                        </div>
+                        <!-- database -->
+                        <div class="flex flex-row mt-5 md:ml-5">
+                            <p class="md:w-25 border-1 rounded-xl md:px-1">Database</p>
+                            <div class="flex flex-row ml-10  md:px-1">
+                                <p>MY SQL</p>
+                            </div>
+                        </div>
+                        <!-- skill -->
+                        <div class="flex flex-row mt-5 ml-5">
+                            <p class="md:w-25 border-1 rounded-xl md:px-6">Skill</p>
+                            <div class="flex flex-row ml-10 gap-5 md:px-1">
+                                <p>GIT</p>
+                                <p>GITHUB</p>
+                                <p>DOCKER</p>
+                            </div>
+                        </div>
+                    </div>
+                </form>
+                <!-- scoll of technology -->
                 <div class="slider">
                     <div class="slider-track">
                         <div class="logo-group mt-10">
@@ -225,44 +265,51 @@
             </div>
         </article>
         <!-- contect page -->
-        <div class="md:mt-20 md:mb-50">
+        <div class="container md:mt-25 md:mb-10">
             <div class="flex flex-col items-center justify-between md:mt-10">
-                <div class="drop-shadow-xl/50 ">
+                <div class="drop-shadow-xl/50 font-semibold">
                     <h1 class="text-3xl">Let's start</h1>
                     <h1 class="text-2xl ml-13">work together</h1>
                 </div>
-                <div class="container mx-auto inline-flex justify-between items-center gap-10 md:mt-8">
-                    <div class=""> 
-                        <p>
-                            Ready to start your next project? Get in touch today.<br> Send a message, and let's discuss how we can achieve your goals.<br> Guaranteed response within 24 hours.
+                <div class="container mx-auto flex flex-row justify-between items-center gap-10 md:mt-8">
+                    <div class="md:ml-5">
+                        <p class="md:text-xl text-blue-500 drop-shadow-xl/50">
+                            Ready to start your next project?<br>
+                        </p> 
+                        <p class="md:text-xl text-blue-500 text-center drop-shadow-xl/50">
+                            Get in touch today.
+                        </p> 
+                         
+                        <p class="md:text-lg drop-shadow-xl/50">
+                            Send a message, and let's discuss how we can achieve your goals.<br> Guaranteed response within 24 hours.
                         </p>
-                        <div>
-                            <div class="flex flex-row">
-                                <i class="fa-regular fa-envelope md:bg-red-100 p-1 m-1"></i>
+                        <div class="md:mt-5 md:ml-2">
+                            <div class="flex flex-row items-center gap-2 md:mb-3">
+                                <i class=" fa-regular fa-envelope bg-blue-200 p-2 m-1 rounded-lg"></i>
                                 <h4>sinh3784@gmail.com</h4>
                             </div>
-                            <div class="flex flex-row">
-                                <i></i>
+                            <div class="flex flex-row items-center gap-2 md:mb-3">
+                                <i class="fa-solid fa-phone bg-blue-200 p-2 m-1 rounded-lg"></i>
                                 <h4>+855 11 416 703</h4>
                             </div>
-                            <div class="flex flex-row">
-                                <i></i>
+                            <div class="flex flex-row items-center gap-2 md:mb-3">
+                                <i class="fa-solid fa-location-dot bg-blue-200 p-2 m-1 px-2 rounded-lg"></i>
                                 <h4>Phnom Penh, Cambodia</h4>
                             </div>
-                            <div class="flex flex-row">
-                                <i></i>
+                            <div class="flex flex-row items-center gap-2">
+                               <i class="fa-solid fa-message bg-blue-200 p-2 m-1 rounded-lg"></i>
                                 <h4>Replies within 24 hours</h4>
                             </div>
                         </div>
                     </div>
                     <!-- message form -->
-                    <div class="flex justify-end md:mr-10 md:mt-">
+                    <div class="flex justify-end md:mr-10 md:mt-10">
                         <form action="" class="bg-olive-100 shadow-xl/20 md:border-2 md:w-80 md:h-95 md:p-5 md:m-3 rounded-xl flex flex-col items-center">
                             <div class="md:w-58">
                                 <!-- name form -->
                                 <div class="flex flex-col">
                                     <label for="email" class="form-label md:ml-3 md:mt-4">Name</label>
-                                    <div class="md:border-1 rounded-lg md:p-1 md:flex md:flex-row">
+                                    <div class="md:border-1 rounded-lg md:p-1 md:flex md:flex-row hover:shadow-indigo-500/50 hover:shadow-lg">
                                         <img src="/asset/icon/user.png" class="w-5 h-5 md:mt-[2px] md:ml-1" alt="user">
                                         <h1 class="md:ml-2">|</h1>
                                         <input type="text" id="name" placeholder="Your name ..." class="text-left md:ml-2 no-underline focus:outline-none">
@@ -271,7 +318,7 @@
                                 <!-- Email form -->
                                 <div class="flex flex-col">
                                     <label for="email" class="form-label md:ml-3 md:mt-4">Email</label>
-                                    <div class="md:border-1 rounded-lg md:p-1 md:flex md:flex-row">
+                                    <div class="md:border-1 rounded-lg md:p-1 md:flex md:flex-row hover:shadow-indigo-500/50 hover:shadow-lg">
                                         <i class="fa-regular fa-envelope md:mt-[5px] md:ml-1"></i>
                                         <h1 class="md:ml-2">|</h1>
                                         <input type="email" id="email" placeholder="Your email ..." class="text-left md:ml-2 no-underline focus:outline-none">
@@ -280,23 +327,34 @@
                                 <!-- Topic form -->
                                 <div class="flex flex-col">
                                     <label for="email" class="form-label md:ml-3 md:mt-4">Topic</label>
-                                    <div class="md:border-1 rounded-lg md:p-1 md:flex md:flex-row">
-                                        <i class="fa-solid fa-lock md:mt-[5px] md:ml-1"></i>
+                                    <div class="border-1 rounded-lg md:p-1 flex flex-row hover:shadow-indigo-500/50 hover:shadow-lg">
+                                        <i class="fa-solid fa-book md:mt-[5px] md:ml-1"></i>
                                         <h1 class="md:ml-2">|</h1>
-                                        <input type="password" id="password" placeholder="Your topic ..." class="text-left md:ml-2 no-underline focus:outline-none">
+                                        <input type="password" id="password" placeholder="Topic ..." class="text-left md:ml-2 no-underline focus:outline-none">
                                     </div>
                                 </div>
-                                <div class="md:flex md:flex-row md:justify-center md:items-center md:gap-2 md:mt-2">
-
-                                    <h1 class="text-[13px]">forget Password ?</h1>
-                                </div>
                                 <!-- submit button -->
-                                <div class="md:flex md:justify-center md:items-center md:mt-5">
+                                <div class="md:flex md:justify-center md:items-center md:mt-7">
                                     <button type="submit" class="border-1 rounded-2xl cursor-pointer hover:bg-blue-400 hover:shadow-indigo-500/50 hover:shadow-lg focus:outline-1 focus:outline-offset-2 focus:outline-blue-600 active:bg-blue-700 px-6 md:mx-3 text-lg">Send Message</button>
                                 </div>
-                                <div class="md:flex md:justify-center md:items-center mt-2">
-                                    <h4 class="text-[12px] mr-2">Don't have an accuont ?</h4>
-                                    <a href="" class="text-[12px] underline hover:text-blue-500">Sign Up</a>
+                                <div class="flex flex-col justify-center items-center md:mt-3">
+                                    <div>
+                                    <h6>Social Media</h6> 
+                                    </div>
+                                    <div class="flex flex-row gap-5 justify-center items-center">
+                                        <div>
+                                            <i class="fa-brands fa-facebook"></i>
+                                        </div>
+                                        <div>
+                                            <i class="fa-brands fa-discord"></i>
+                                        </div>
+                                        <div>
+                                            <i class="fa-brands fa-telegram"></i>
+                                        </div>
+                                        <div>
+                                            <i class="fa-brands fa-square-instagram"></i>
+                                        </div>
+                                    </div>
                                 </div>
                             </div>
                         </form>
@@ -306,7 +364,7 @@
         </div>
     </main>
     <footer>
-        <p>&copy build by Yi YongSinh 2026</p>
+        <p class="text-1">&copy build by Yi YongSinh 2026</p>
     </footer>
 </body>
 </html>
