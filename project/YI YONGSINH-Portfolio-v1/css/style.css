@@ -4,7 +4,7 @@ body{
     padding: 0;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     background-color: beige;
-    background-image: url(/photo/p4.webp);
+    background-image: url(/project/YI\ YONGSINH-Portfolio-v1/photo/p4.webp);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
@@ -102,11 +102,11 @@ h1{
     text-decoration: none;
 }
 main{
-    margin-bottom: ;
+    margin-bottom: 80px;
 }
 .footer{
     color: aliceblue;
 }
 .footer p{
-    margin-top: 40px;
+    margin-top: 0px;
 }

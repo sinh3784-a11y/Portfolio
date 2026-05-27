@@ -3,16 +3,10 @@ body{
     padding: 0;
     font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     background-color: beige;
-    background-image: url(/photo/p4.webp);
     background-size: cover;
     background-repeat: no-repeat;
     background-position: center;
-}
-h1{
-    text-align: center;
-    color: rgb(255, 255, 255);
-    font-size: 50px;
-    margin-bottom: 50px;
+    background-image: url(/project/YI\ YONGSINH-Portfolio-v1/photo/p4.webp);
 }
 .header{
     margin: auto;
