@@ -1,6 +1,9 @@
 .slider{
     overflow: hidden;
     width: 100%;
+    position: relative;
+    -webkit-mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
+    mask-image: linear-gradient(to right, transparent 0%, black 10%, black 90%, transparent 100%);
 }
 .slider-track{
     display: flex;
@@ -8,10 +11,9 @@
     animation: scroll 35s linear infinite;
 }
 
-.slider-track:hover{
+.slider:hover .slider-track {
     animation-play-state: paused;
 }
-
 .logo-group{
     display: flex;
     align-items: center;
